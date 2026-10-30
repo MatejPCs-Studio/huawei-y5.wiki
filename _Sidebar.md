@@ -1,7 +1,7 @@
-[Home](Home)
+### [Home](Home)
 
 <details>
-<summary><a href="Unlocking-the-device">Unlocking the device</a></summary>
+<summary><h3><a href="Unlocking-the-device">Unlocking the device</a></h3></summary>
 
 - [Unlocking](Unlocking-the-device#unlocking)
 - [Testing](Unlocking-the-device#testing)
@@ -11,7 +11,9 @@
 </details>
 
 <details>
-<summary><a href="Installing-a-custom-rom">Installing a custom rom</a></summary>
+<summary><h3><a href="Installing-a-custom-rom">Installing a custom rom</a></h3></summary>
+
+<dl><dd>
 
 <details>
 <summary><a href="Installing-a-custom-rom#lineageos-17">LineageOS 17</a></summary>
@@ -36,5 +38,7 @@
 - [Bugs](Installing-a-custom-rom#bugs-1)
 
 </details>
+
+</dd></dl>
 
 </details>
