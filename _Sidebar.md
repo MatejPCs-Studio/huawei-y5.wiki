@@ -1,15 +1,7 @@
-## 📱 Huawei Y5 2018
+[Home](Home)
 
----
-
-### 🏠 [Home](Home)
-
----
-
-<details open>
-<summary><b>🔓 Unlocking the device</b></summary>
-
-&nbsp;&nbsp;➜ [**Open page**](Unlocking-the-device)
+<details>
+<summary><a href="Unlocking-the-device">Unlocking the device</a></summary>
 
 - [Unlocking](Unlocking-the-device#unlocking)
 - [Testing](Unlocking-the-device#testing)
@@ -18,43 +10,31 @@
 
 </details>
 
----
-
-<details open>
-<summary><b>💿 Installing a custom rom</b></summary>
-
-&nbsp;&nbsp;➜ [**Open page**](Installing-a-custom-rom)
+<details>
+<summary><a href="Installing-a-custom-rom">Installing a custom rom</a></summary>
 
 <details>
-<summary><b>LineageOS 17</b></summary>
+<summary><a href="Installing-a-custom-rom#lineageos-17">LineageOS 17</a></summary>
 
-1. [Step 1](Installing-a-custom-rom#step-1)
-2. [Step 2](Installing-a-custom-rom#step-2)
-3. [Step 3](Installing-a-custom-rom#step-3)
-4. [Step 4](Installing-a-custom-rom#step-4)
-5. [Step 5](Installing-a-custom-rom#step-5)
-
-- [Credits](Installing-a-custom-rom#credits)
+- [Step 1](Installing-a-custom-rom#step-1)
+- [Step 2](Installing-a-custom-rom#step-2)
+- [Step 3](Installing-a-custom-rom#step-3)
+- [Step 4](Installing-a-custom-rom#step-4)
+- [Step 5](Installing-a-custom-rom#step-5)
 - [Bugs](Installing-a-custom-rom#bugs)
 
 </details>
 
 <details>
-<summary><b>DotOS 3</b></summary>
+<summary><a href="Installing-a-custom-rom#dotos-3">DotOS 3</a></summary>
 
-1. [Step 1](Installing-a-custom-rom#step-1-1)
-2. [Step 2](Installing-a-custom-rom#step-2-1)
-3. [Step 3](Installing-a-custom-rom#step-3-1)
-4. [Step 4](Installing-a-custom-rom#step-4-1)
-5. [Step 5](Installing-a-custom-rom#step-5-1)
-
-- [Credits](Installing-a-custom-rom#credits-1)
+- [Step 1](Installing-a-custom-rom#step-1-1)
+- [Step 2](Installing-a-custom-rom#step-2-1)
+- [Step 3](Installing-a-custom-rom#step-3-1)
+- [Step 4](Installing-a-custom-rom#step-4-1)
+- [Step 5](Installing-a-custom-rom#step-5-1)
 - [Bugs](Installing-a-custom-rom#bugs-1)
 
 </details>
 
 </details>
-
----
-
-<sub>⚠️ Flash at your own risk. Always take a full backup first.</sub>
