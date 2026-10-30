@@ -6,12 +6,12 @@
 
 ## 🔓 Unlocking the device
 
-[📖 Overview](Home-Unlocking-the-device)
+[Overview](Unlocking-the-device)
 
-### - [🔑 Unlocking](Home-Unlocking-the-device#unlocking)
-- [🧪 Testing](Home-Unlocking-the-device#testing)
-- [📱 Custom ROM](Home-Unlocking-the-device#custom-rom)
-- [⭐ Credits](Home-Unlocking-the-device#credits)
+### - [Unlocking](Unlocking-the-device#unlocking)
+### - [Testing](Unlocking-the-device#testing)
+### - [Custom ROM](Unlocking-the-device#custom-rom)
+### - [Credits](Unlocking-the-device#credits)
 
 ---
 
