@@ -95,6 +95,7 @@ Lots and lots of people on the [4PDA forum](https://4pda.to/forum/index.php?show
 
 ### Bugs
 > **Once in system DO NOT use Advanced Reboot, it will not boot back.**
+
 You tell me!
 
 ---
