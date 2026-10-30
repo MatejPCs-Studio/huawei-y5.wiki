@@ -1,12 +1,12 @@
-'''[[Home]]'''
+<big>'''[[Home]]'''</big>
 
-'''[[Unlocking-the-device|Unlocking the device]]'''
+:<big>'''[[Unlocking-the-device|Unlocking the device]]'''</big>
 * [[Unlocking-the-device#unlocking|Unlocking]]
 * [[Unlocking-the-device#testing|Testing]]
 * [[Unlocking-the-device#custom-rom|Custom Rom]]
 * [[Unlocking-the-device#credits|Credits]]
 
-'''[[Installing-a-custom-rom|Installing a custom rom]]'''
+:<big>'''[[Installing-a-custom-rom|Installing a custom rom]]'''</big>
 * [[Installing-a-custom-rom#lineageos-17|LineageOS 17]]
 ** [[Installing-a-custom-rom#step-1|Step 1]]
 ** [[Installing-a-custom-rom#step-2|Step 2]]
