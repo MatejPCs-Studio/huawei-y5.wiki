@@ -1,4 +1,4 @@
-<big><big>'''[[Home]]'''</big></big>
+== [[Home]] ==
 
 :<big>'''[[Unlocking-the-device|Unlocking the device]]'''</big>
 :* [[Unlocking-the-device#unlocking|Unlocking]]
