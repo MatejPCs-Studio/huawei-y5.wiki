@@ -1,7 +1,5 @@
 # LineageOS 17
 
-## How to install LineageOS 17
-
 > Wifi + BL working, SIM and DATA work. In Czechia only EDGE connection
 
 > **⚠️ IMPORTANT**
@@ -96,15 +94,13 @@ And we are done! After that flashes, click Reboot System or go to the main menu 
 
 Lots and lots of people on the [4PDA forum](https://4pda.to/forum/index.php?showtopic=982322) for this device!
 
-### Bug
+### Bugs
 
 You tell me!
 
 ---
 
 # DotOS 3
-
-## How to install DotOS
 
 > Wifi + BL working, SIM and DATA work. In Czechia only EDGE connection
 
@@ -198,6 +194,6 @@ And we are done! After that flashes, click Reboot System or go to the main menu 
 
 Lots and lots of people on the [4PDA forum](https://4pda.to/forum/index.php?showtopic=982322) for this device!
 
-### Bug
+### Bugs
 
 You tell me!
