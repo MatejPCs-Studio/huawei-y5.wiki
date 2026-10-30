@@ -1,0 +1,23 @@
+'''[[Home]]'''
+
+'''[[Unlocking-the-device|Unlocking the device]]'''
+* [[Unlocking-the-device#unlocking|Unlocking]]
+* [[Unlocking-the-device#testing|Testing]]
+* [[Unlocking-the-device#custom-rom|Custom Rom]]
+* [[Unlocking-the-device#credits|Credits]]
+
+'''[[Installing-a-custom-rom|Installing a custom rom]]'''
+* [[Installing-a-custom-rom#lineageos-17|LineageOS 17]]
+** [[Installing-a-custom-rom#step-1|Step 1]]
+** [[Installing-a-custom-rom#step-2|Step 2]]
+** [[Installing-a-custom-rom#step-3|Step 3]]
+** [[Installing-a-custom-rom#step-4|Step 4]]
+** [[Installing-a-custom-rom#step-5|Step 5]]
+** [[Installing-a-custom-rom#bugs|Bugs]]
+* [[Installing-a-custom-rom#dotos-3|DotOS 3]]
+** [[Installing-a-custom-rom#step-1-1|Step 1]]
+** [[Installing-a-custom-rom#step-2-1|Step 2]]
+** [[Installing-a-custom-rom#step-3-1|Step 3]]
+** [[Installing-a-custom-rom#step-4-1|Step 4]]
+** [[Installing-a-custom-rom#step-5-1|Step 5]]
+** [[Installing-a-custom-rom#bugs-1|Bugs]]
