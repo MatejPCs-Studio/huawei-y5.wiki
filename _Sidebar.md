@@ -1,6 +1,6 @@
-* [[Home]]
-  * [[Home Unlocking the device]]
-    * [[Home Unlocking the device/Unlocking]]
-    * [[Home Unlocking the device/Testing]]
-    * [[Home Unlocking the device/Custom Rom]]
-    * [[Home Unlocking the device/Credits]]
+* [Home](Home)
+  * [Home Unlocking the device](Home-Unlocking-the-device)
+    * [Unlocking](Home-Unlocking-the-device-Unlocking)
+    * [Testing](Home-Unlocking-the-device-Testing)
+    * [Custom Rom](Home-Unlocking-the-device-Custom-Rom)
+    * [Credits](Home-Unlocking-the-device-Credits)
