@@ -1,6 +1,11 @@
 ### Pages
 
 - [Home](Home)
+- **[Unlocking the device](Unlocking-the-device)**
+  - [Unlocking](Unlocking-the-device#unlocking)
+  - [Testing](Unlocking-the-device#testing)
+  - [Custom Rom](Unlocking-the-device#custom-rom)
+  - [Credits](Unlocking-the-device#credits)
 - **[Installing a custom rom](Installing-a-custom-rom)**
   - [LineageOS 17](Installing-a-custom-rom#lineageos-17)
     - [Step 1](Installing-a-custom-rom#step-1)
@@ -18,5 +23,3 @@
     - [Step 5](Installing-a-custom-rom#step-5-1)
     - [Credits](Installing-a-custom-rom#credits-1)
     - [Bugs](Installing-a-custom-rom#bugs-1)
-- **[Unlocking the device](Unlocking-the-device)**
-  - _(send me the page's headings and I'll fill these in)_
