@@ -1,0 +1,6 @@
+- [Home](Home)
+  - [Unlocking the device](Home-Unlocking-the-device)
+    - [Unlocking](Unlocking)
+    - [Testing](Testing)
+    - [Custom Rom](Custom-Rom)
+    - [Credits](Credits)
