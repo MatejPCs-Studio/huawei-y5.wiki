@@ -88,14 +88,13 @@ adb sideload lineageos-17.zip
 
 And we are done! After that flashes, click Reboot System or go to the main menu and click Reboot -> System!
 
-> **Once in system DO NOT use Advanced Reboot, it will not boot back.**
 
 ### Credits
 
 Lots and lots of people on the [4PDA forum](https://4pda.to/forum/index.php?showtopic=982322) for this device!
 
 ### Bugs
-
+> **Once in system DO NOT use Advanced Reboot, it will not boot back.**
 You tell me!
 
 ---
